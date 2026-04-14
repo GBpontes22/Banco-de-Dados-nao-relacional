@@ -1,0 +1,69 @@
+[{
+  "_id": {
+    "$oid": "69deafbd7ac707c95c59b989"
+  },
+  "nome": "João Silva",
+  "idade": 21,
+  "curso": "ADS",
+  "notas": [
+    7,
+    8,
+    9
+  ],
+  "endereco": {
+    "cidade": "Maricá",
+    "estado": "RJ"
+  }
+},
+{
+  "_id": {
+    "$oid": "69deafbd7ac707c95c59b98a"
+  },
+  "nome": "Maria Souza",
+  "idade": 22,
+  "curso": "ADS",
+  "notas": [
+    8,
+    7,
+    9,
+    10
+  ],
+  "endereco": {
+    "cidade": "Niterói",
+    "estado": "RJ"
+  }
+},
+{
+  "_id": {
+    "$oid": "69deafbd7ac707c95c59b98c"
+  },
+  "nome": "Ana Costa",
+  "idade": 21,
+  "curso": "ADS",
+  "notas": [
+    9,
+    9,
+    8
+  ],
+  "endereco": {
+    "cidade": "Rio de Janeiro",
+    "estado": "RJ"
+  }
+},
+{
+  "_id": {
+    "$oid": "69deafbd7ac707c95c59b98d"
+  },
+  "nome": "Lucas Almeida",
+  "idade": 23,
+  "curso": "SI",
+  "notas": [
+    7,
+    6,
+    8
+  ],
+  "endereco": {
+    "cidade": "Maricá",
+    "estado": "RJ"
+  }
+}]
